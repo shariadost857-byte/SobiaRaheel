@@ -1,0 +1,50 @@
+SOBIA RAHEEL — PREMIUM DARK PORTFOLIO
+=====================================
+
+WEBSITE FILE
+- Sobia_Raheel_Premium_Dark_Portfolio.html
+- A complete, responsive website in one file. It includes HTML, CSS and JavaScript.
+- Open the file in Chrome, Edge or Firefox to preview it.
+
+FREE PUBLISHING WITH GITHUB PAGES
+1. Create/sign in to a free account at https://github.com/
+2. Go to https://github.com/new
+3. Repository name: sobia-raheel-portfolio
+4. Select Public and create the repository.
+5. Upload the portfolio HTML file. Name it index.html.
+6. Commit the file to the main branch.
+7. Open Settings → Pages.
+8. Under Build and deployment, choose Deploy from a branch.
+9. Choose branch main and folder /(root), then Save.
+10. Wait for deployment. GitHub Pages will display the public site address.
+
+Your site address will follow this pattern:
+https://YOUR-GITHUB-USERNAME.github.io/sobia-raheel-portfolio/
+
+This is a URL pattern, not a live website link. The website becomes public only after you complete the GitHub Pages setup.
+
+HOW TO EDIT YOUR WEBSITE LATER
+Option A — Edit on GitHub:
+1. Open your repository and select index.html.
+2. Click the pencil/Edit icon.
+3. Edit the text carefully without removing the surrounding HTML tags.
+4. Commit changes. GitHub Pages will republish the website.
+
+Option B — Edit on your computer:
+1. Open index.html in Notepad or Visual Studio Code.
+2. Change the text or percentages.
+3. Save the file as index.html.
+4. Upload/replace index.html in your GitHub repository and commit.
+
+CONTENT AND PRIVACY NOTES
+- The content is based on the uploaded one-page CV and details provided in the request.
+- The CV states 10 years of teaching experience and does not list employer names or employment dates; none have been fabricated.
+- Achievements are presented as educational projects/impact, not invented client engagements.
+- Skill and language percentages are reproduced from the CV; they are not independently verified.
+- The public page displays Karachi, Pakistan and omits the full residential street address.
+- The phone number from the CV is included. Confirm consent before publishing it publicly.
+- No email address was supplied, so none has been invented.
+- The supplied CV supports teaching and mentoring services, not website development; the site therefore positions Sobia as an educator.
+
+IMPORTANT
+The website files are prepared, but they are not yet published online. Creating a repository and enabling Pages must be completed in your GitHub account. Do not treat the URL pattern above as a live URL until deployment is complete.
